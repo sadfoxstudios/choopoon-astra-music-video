@@ -1,0 +1,1763 @@
+{
+  "01_Village": {
+    "art": {
+      "parent": null,
+      "pivot": [
+        836,
+        470
+      ],
+      "children": [
+        "sky",
+        "mountains",
+        "village",
+        "ground",
+        "tree",
+        "bridge",
+        "water",
+        "flowers",
+        "singer",
+        "man",
+        "woman",
+        "sheep",
+        "horn"
+      ]
+    },
+    "horn": {
+      "parent": "art",
+      "pivot": [
+        870,
+        404
+      ],
+      "children": []
+    },
+    "sheep": {
+      "parent": "art",
+      "pivot": [
+        424,
+        782
+      ],
+      "children": []
+    },
+    "woman": {
+      "parent": "art",
+      "pivot": [
+        700,
+        760
+      ],
+      "children": [
+        "woman-head",
+        "woman-arm"
+      ]
+    },
+    "woman-arm": {
+      "parent": "woman",
+      "pivot": [
+        668,
+        434
+      ],
+      "children": []
+    },
+    "woman-head": {
+      "parent": "woman",
+      "pivot": [
+        728,
+        370
+      ],
+      "children": []
+    },
+    "man": {
+      "parent": "art",
+      "pivot": [
+        310,
+        636
+      ],
+      "children": []
+    },
+    "singer": {
+      "parent": "art",
+      "pivot": [
+        1292,
+        328
+      ],
+      "children": []
+    },
+    "flowers": {
+      "parent": "art",
+      "pivot": [
+        60,
+        930
+      ],
+      "children": []
+    },
+    "water": {
+      "parent": "art",
+      "pivot": [
+        820,
+        906
+      ],
+      "children": []
+    },
+    "bridge": {
+      "parent": "art",
+      "pivot": [
+        400,
+        860
+      ],
+      "children": []
+    },
+    "tree": {
+      "parent": "art",
+      "pivot": [
+        220,
+        650
+      ],
+      "children": []
+    },
+    "ground": {
+      "parent": "art",
+      "pivot": [
+        840,
+        700
+      ],
+      "children": []
+    },
+    "village": {
+      "parent": "art",
+      "pivot": [
+        1040,
+        480
+      ],
+      "children": []
+    },
+    "mountains": {
+      "parent": "art",
+      "pivot": [
+        1100,
+        200
+      ],
+      "children": []
+    },
+    "sky": {
+      "parent": "art",
+      "pivot": [
+        1100,
+        60
+      ],
+      "children": []
+    }
+  },
+  "02_Singer": {
+    "art": {
+      "parent": null,
+      "pivot": [
+        836,
+        470
+      ],
+      "children": [
+        "clouds",
+        "birds",
+        "singer"
+      ]
+    },
+    "singer": {
+      "parent": "art",
+      "pivot": [
+        1230,
+        928
+      ],
+      "children": [
+        "singer-head",
+        "singer-forearm",
+        "singer-microphone"
+      ]
+    },
+    "singer-microphone": {
+      "parent": "singer",
+      "pivot": [
+        1046,
+        580
+      ],
+      "children": []
+    },
+    "singer-forearm": {
+      "parent": "singer",
+      "pivot": [
+        932,
+        824
+      ],
+      "children": []
+    },
+    "singer-head": {
+      "parent": "singer",
+      "pivot": [
+        1188,
+        416
+      ],
+      "children": [
+        "singer-head-mouth",
+        "singer-head-eye-left",
+        "singer-head-eye-right",
+        "singer-head-brow"
+      ]
+    },
+    "singer-head-brow": {
+      "parent": "singer-head",
+      "pivot": [
+        1136,
+        164
+      ],
+      "children": []
+    },
+    "singer-head-eye-right": {
+      "parent": "singer-head",
+      "pivot": [
+        1158,
+        212
+      ],
+      "children": []
+    },
+    "singer-head-eye-left": {
+      "parent": "singer-head",
+      "pivot": [
+        1060,
+        260
+      ],
+      "children": []
+    },
+    "singer-head-mouth": {
+      "parent": "singer-head",
+      "pivot": [
+        1152,
+        328
+      ],
+      "children": []
+    },
+    "birds": {
+      "parent": "art",
+      "pivot": [
+        514,
+        158
+      ],
+      "children": []
+    },
+    "clouds": {
+      "parent": "art",
+      "pivot": [
+        340,
+        320
+      ],
+      "children": []
+    }
+  },
+  "03_Bridge": {
+    "art": {
+      "parent": null,
+      "pivot": [
+        836,
+        470
+      ],
+      "children": [
+        "sky",
+        "mountains",
+        "village",
+        "ground",
+        "tree",
+        "bridge",
+        "water",
+        "flowers",
+        "woman",
+        "horn",
+        "sheep"
+      ]
+    },
+    "sheep": {
+      "parent": "art",
+      "pivot": [
+        406,
+        782
+      ],
+      "children": [
+        "sheep-head",
+        "sheep-bell",
+        "sheep-front-leg"
+      ]
+    },
+    "sheep-front-leg": {
+      "parent": "sheep",
+      "pivot": [
+        426,
+        712
+      ],
+      "children": []
+    },
+    "sheep-bell": {
+      "parent": "sheep",
+      "pivot": [
+        492,
+        658
+      ],
+      "children": []
+    },
+    "sheep-head": {
+      "parent": "sheep",
+      "pivot": [
+        458,
+        624
+      ],
+      "children": []
+    },
+    "horn": {
+      "parent": "art",
+      "pivot": [
+        1106,
+        334
+      ],
+      "children": []
+    },
+    "woman": {
+      "parent": "art",
+      "pivot": [
+        834,
+        754
+      ],
+      "children": [
+        "woman-head",
+        "woman-arm",
+        "woman-boot-left",
+        "woman-boot-right",
+        "woman-braid"
+      ]
+    },
+    "woman-braid": {
+      "parent": "woman",
+      "pivot": [
+        914,
+        184
+      ],
+      "children": []
+    },
+    "woman-boot-right": {
+      "parent": "woman",
+      "pivot": [
+        1026,
+        698
+      ],
+      "children": []
+    },
+    "woman-boot-left": {
+      "parent": "woman",
+      "pivot": [
+        644,
+        702
+      ],
+      "children": []
+    },
+    "woman-arm": {
+      "parent": "woman",
+      "pivot": [
+        754,
+        292
+      ],
+      "children": [
+        "woman-arm-hand"
+      ]
+    },
+    "woman-arm-hand": {
+      "parent": "woman-arm",
+      "pivot": [
+        636,
+        422
+      ],
+      "children": []
+    },
+    "woman-head": {
+      "parent": "woman",
+      "pivot": [
+        844,
+        198
+      ],
+      "children": [
+        "woman-head-scarf",
+        "woman-head-eyes",
+        "woman-head-mouth"
+      ]
+    },
+    "woman-head-mouth": {
+      "parent": "woman-head",
+      "pivot": [
+        864,
+        132
+      ],
+      "children": []
+    },
+    "woman-head-eyes": {
+      "parent": "woman-head",
+      "pivot": [
+        840,
+        98
+      ],
+      "children": []
+    },
+    "woman-head-scarf": {
+      "parent": "woman-head",
+      "pivot": [
+        700,
+        180
+      ],
+      "children": []
+    },
+    "flowers": {
+      "parent": "art",
+      "pivot": [
+        60,
+        930
+      ],
+      "children": []
+    },
+    "water": {
+      "parent": "art",
+      "pivot": [
+        820,
+        906
+      ],
+      "children": []
+    },
+    "bridge": {
+      "parent": "art",
+      "pivot": [
+        400,
+        860
+      ],
+      "children": []
+    },
+    "tree": {
+      "parent": "art",
+      "pivot": [
+        220,
+        650
+      ],
+      "children": []
+    },
+    "ground": {
+      "parent": "art",
+      "pivot": [
+        840,
+        700
+      ],
+      "children": []
+    },
+    "village": {
+      "parent": "art",
+      "pivot": [
+        1040,
+        480
+      ],
+      "children": []
+    },
+    "mountains": {
+      "parent": "art",
+      "pivot": [
+        1100,
+        200
+      ],
+      "children": []
+    },
+    "sky": {
+      "parent": "art",
+      "pivot": [
+        1100,
+        60
+      ],
+      "children": []
+    }
+  },
+  "04_Glance": {
+    "art": {
+      "parent": null,
+      "pivot": [
+        836,
+        470
+      ],
+      "children": [
+        "man",
+        "pipe",
+        "smoke"
+      ]
+    },
+    "smoke": {
+      "parent": "art",
+      "pivot": [
+        1482,
+        494
+      ],
+      "children": []
+    },
+    "pipe": {
+      "parent": "art",
+      "pivot": [
+        984,
+        578
+      ],
+      "children": []
+    },
+    "man": {
+      "parent": "art",
+      "pivot": [
+        750,
+        914
+      ],
+      "children": [
+        "man-head"
+      ]
+    },
+    "man-head": {
+      "parent": "man",
+      "pivot": [
+        770,
+        818
+      ],
+      "children": [
+        "man-head-eye-left",
+        "man-head-eye-right",
+        "man-head-brow-left",
+        "man-head-brow-right",
+        "man-head-moustache",
+        "man-head-nose"
+      ]
+    },
+    "man-head-nose": {
+      "parent": "man-head",
+      "pivot": [
+        820,
+        392
+      ],
+      "children": []
+    },
+    "man-head-moustache": {
+      "parent": "man-head",
+      "pivot": [
+        860,
+        498
+      ],
+      "children": []
+    },
+    "man-head-brow-right": {
+      "parent": "man-head",
+      "pivot": [
+        840,
+        282
+      ],
+      "children": []
+    },
+    "man-head-brow-left": {
+      "parent": "man-head",
+      "pivot": [
+        770,
+        306
+      ],
+      "children": []
+    },
+    "man-head-eye-right": {
+      "parent": "man-head",
+      "pivot": [
+        902,
+        302
+      ],
+      "children": []
+    },
+    "man-head-eye-left": {
+      "parent": "man-head",
+      "pivot": [
+        678,
+        372
+      ],
+      "children": []
+    }
+  },
+  "05_SwayLeft": {
+    "art": {
+      "parent": null,
+      "pivot": [
+        836,
+        470
+      ],
+      "children": [
+        "sky",
+        "mountains",
+        "village",
+        "ground",
+        "tree",
+        "man",
+        "pipe",
+        "smoke",
+        "arm-left",
+        "arm-right"
+      ]
+    },
+    "arm-right": {
+      "parent": "art",
+      "pivot": [
+        812,
+        392
+      ],
+      "children": [
+        "arm-right-hand"
+      ]
+    },
+    "arm-right-hand": {
+      "parent": "arm-right",
+      "pivot": [
+        958,
+        336
+      ],
+      "children": []
+    },
+    "arm-left": {
+      "parent": "art",
+      "pivot": [
+        568,
+        386
+      ],
+      "children": [
+        "arm-left-hand"
+      ]
+    },
+    "arm-left-hand": {
+      "parent": "arm-left",
+      "pivot": [
+        406,
+        380
+      ],
+      "children": []
+    },
+    "smoke": {
+      "parent": "art",
+      "pivot": [
+        778,
+        244
+      ],
+      "children": []
+    },
+    "pipe": {
+      "parent": "art",
+      "pivot": [
+        672,
+        272
+      ],
+      "children": []
+    },
+    "man": {
+      "parent": "art",
+      "pivot": [
+        750,
+        674
+      ],
+      "children": [
+        "man-head",
+        "man-boot-left",
+        "man-boot-right"
+      ]
+    },
+    "man-boot-right": {
+      "parent": "man",
+      "pivot": [
+        866,
+        774
+      ],
+      "children": []
+    },
+    "man-boot-left": {
+      "parent": "man",
+      "pivot": [
+        600,
+        784
+      ],
+      "children": []
+    },
+    "man-head": {
+      "parent": "man",
+      "pivot": [
+        612,
+        338
+      ],
+      "children": []
+    },
+    "tree": {
+      "parent": "art",
+      "pivot": [
+        220,
+        650
+      ],
+      "children": []
+    },
+    "ground": {
+      "parent": "art",
+      "pivot": [
+        840,
+        700
+      ],
+      "children": []
+    },
+    "village": {
+      "parent": "art",
+      "pivot": [
+        1040,
+        480
+      ],
+      "children": []
+    },
+    "mountains": {
+      "parent": "art",
+      "pivot": [
+        1100,
+        200
+      ],
+      "children": []
+    },
+    "sky": {
+      "parent": "art",
+      "pivot": [
+        1100,
+        60
+      ],
+      "children": []
+    }
+  },
+  "06_Wink": {
+    "art": {
+      "parent": null,
+      "pivot": [
+        835,
+        470
+      ],
+      "children": [
+        "sky",
+        "mountains",
+        "village",
+        "ground",
+        "tree",
+        "man",
+        "pipe",
+        "smoke",
+        "arm-left",
+        "arm-right"
+      ]
+    },
+    "arm-right": {
+      "parent": "art",
+      "pivot": [
+        812,
+        392
+      ],
+      "children": [
+        "arm-right-hand"
+      ]
+    },
+    "arm-right-hand": {
+      "parent": "arm-right",
+      "pivot": [
+        958,
+        336
+      ],
+      "children": []
+    },
+    "arm-left": {
+      "parent": "art",
+      "pivot": [
+        568,
+        386
+      ],
+      "children": [
+        "arm-left-hand"
+      ]
+    },
+    "arm-left-hand": {
+      "parent": "arm-left",
+      "pivot": [
+        406,
+        380
+      ],
+      "children": []
+    },
+    "smoke": {
+      "parent": "art",
+      "pivot": [
+        778,
+        244
+      ],
+      "children": []
+    },
+    "pipe": {
+      "parent": "art",
+      "pivot": [
+        672,
+        272
+      ],
+      "children": []
+    },
+    "man": {
+      "parent": "art",
+      "pivot": [
+        750,
+        674
+      ],
+      "children": [
+        "man-head",
+        "man-boot-left",
+        "man-boot-right"
+      ]
+    },
+    "man-boot-right": {
+      "parent": "man",
+      "pivot": [
+        866,
+        774
+      ],
+      "children": []
+    },
+    "man-boot-left": {
+      "parent": "man",
+      "pivot": [
+        600,
+        784
+      ],
+      "children": []
+    },
+    "man-head": {
+      "parent": "man",
+      "pivot": [
+        612,
+        338
+      ],
+      "children": []
+    },
+    "tree": {
+      "parent": "art",
+      "pivot": [
+        220,
+        650
+      ],
+      "children": []
+    },
+    "ground": {
+      "parent": "art",
+      "pivot": [
+        840,
+        700
+      ],
+      "children": []
+    },
+    "village": {
+      "parent": "art",
+      "pivot": [
+        1040,
+        480
+      ],
+      "children": []
+    },
+    "mountains": {
+      "parent": "art",
+      "pivot": [
+        1100,
+        200
+      ],
+      "children": []
+    },
+    "sky": {
+      "parent": "art",
+      "pivot": [
+        1100,
+        60
+      ],
+      "children": []
+    }
+  },
+  "Woman": {
+    "art": {
+      "parent": null,
+      "pivot": [
+        640,
+        426
+      ],
+      "children": [
+        "front",
+        "turn",
+        "profile",
+        "back",
+        "expression-1",
+        "expression-2",
+        "expression-3",
+        "expression-4",
+        "horn"
+      ]
+    },
+    "horn": {
+      "parent": "art",
+      "pivot": [
+        1140,
+        712
+      ],
+      "children": []
+    },
+    "expression-4": {
+      "parent": "art",
+      "pivot": [
+        944,
+        800
+      ],
+      "children": []
+    },
+    "expression-3": {
+      "parent": "art",
+      "pivot": [
+        678,
+        800
+      ],
+      "children": []
+    },
+    "expression-2": {
+      "parent": "art",
+      "pivot": [
+        416,
+        800
+      ],
+      "children": []
+    },
+    "expression-1": {
+      "parent": "art",
+      "pivot": [
+        140,
+        800
+      ],
+      "children": []
+    },
+    "back": {
+      "parent": "art",
+      "pivot": [
+        1110,
+        512
+      ],
+      "children": [
+        "back-head"
+      ]
+    },
+    "back-head": {
+      "parent": "back",
+      "pivot": [
+        1110,
+        112
+      ],
+      "children": []
+    },
+    "profile": {
+      "parent": "art",
+      "pivot": [
+        796,
+        512
+      ],
+      "children": [
+        "profile-head"
+      ]
+    },
+    "profile-head": {
+      "parent": "profile",
+      "pivot": [
+        796,
+        112
+      ],
+      "children": []
+    },
+    "turn": {
+      "parent": "art",
+      "pivot": [
+        490,
+        512
+      ],
+      "children": [
+        "turn-head"
+      ]
+    },
+    "turn-head": {
+      "parent": "turn",
+      "pivot": [
+        490,
+        112
+      ],
+      "children": []
+    },
+    "front": {
+      "parent": "art",
+      "pivot": [
+        166,
+        512
+      ],
+      "children": [
+        "front-head",
+        "front-arm-left",
+        "front-arm-right",
+        "front-leg-left",
+        "front-leg-right"
+      ]
+    },
+    "front-leg-right": {
+      "parent": "front",
+      "pivot": [
+        220,
+        442
+      ],
+      "children": []
+    },
+    "front-leg-left": {
+      "parent": "front",
+      "pivot": [
+        132,
+        442
+      ],
+      "children": []
+    },
+    "front-arm-right": {
+      "parent": "front",
+      "pivot": [
+        242,
+        146
+      ],
+      "children": [
+        "front-arm-right-hand"
+      ]
+    },
+    "front-arm-right-hand": {
+      "parent": "front-arm-right",
+      "pivot": [
+        286,
+        274
+      ],
+      "children": []
+    },
+    "front-arm-left": {
+      "parent": "front",
+      "pivot": [
+        98,
+        146
+      ],
+      "children": [
+        "front-arm-left-hand"
+      ]
+    },
+    "front-arm-left-hand": {
+      "parent": "front-arm-left",
+      "pivot": [
+        54,
+        274
+      ],
+      "children": []
+    },
+    "front-head": {
+      "parent": "front",
+      "pivot": [
+        176,
+        126
+      ],
+      "children": [
+        "front-head-eye-left",
+        "front-head-eye-right",
+        "front-head-mouth"
+      ]
+    },
+    "front-head-mouth": {
+      "parent": "front-head",
+      "pivot": [
+        176,
+        90
+      ],
+      "children": []
+    },
+    "front-head-eye-right": {
+      "parent": "front-head",
+      "pivot": [
+        188,
+        70
+      ],
+      "children": []
+    },
+    "front-head-eye-left": {
+      "parent": "front-head",
+      "pivot": [
+        164,
+        70
+      ],
+      "children": []
+    }
+  },
+  "Sheep": {
+    "art": {
+      "parent": null,
+      "pivot": [
+        640,
+        426
+      ],
+      "children": [
+        "front",
+        "turn",
+        "profile",
+        "back",
+        "step",
+        "leap",
+        "sit",
+        "bell"
+      ]
+    },
+    "bell": {
+      "parent": "art",
+      "pivot": [
+        1164,
+        852
+      ],
+      "children": []
+    },
+    "sit": {
+      "parent": "art",
+      "pivot": [
+        882,
+        852
+      ],
+      "children": []
+    },
+    "leap": {
+      "parent": "art",
+      "pivot": [
+        520,
+        852
+      ],
+      "children": []
+    },
+    "step": {
+      "parent": "art",
+      "pivot": [
+        160,
+        852
+      ],
+      "children": []
+    },
+    "back": {
+      "parent": "art",
+      "pivot": [
+        1126,
+        390
+      ],
+      "children": []
+    },
+    "profile": {
+      "parent": "art",
+      "pivot": [
+        792,
+        390
+      ],
+      "children": []
+    },
+    "turn": {
+      "parent": "art",
+      "pivot": [
+        458,
+        390
+      ],
+      "children": []
+    },
+    "front": {
+      "parent": "art",
+      "pivot": [
+        152,
+        390
+      ],
+      "children": [
+        "front-head",
+        "front-bell",
+        "front-leg-left",
+        "front-leg-right"
+      ]
+    },
+    "front-leg-right": {
+      "parent": "front",
+      "pivot": [
+        182,
+        276
+      ],
+      "children": []
+    },
+    "front-leg-left": {
+      "parent": "front",
+      "pivot": [
+        120,
+        276
+      ],
+      "children": []
+    },
+    "front-bell": {
+      "parent": "front",
+      "pivot": [
+        148,
+        188
+      ],
+      "children": []
+    },
+    "front-head": {
+      "parent": "front",
+      "pivot": [
+        150,
+        170
+      ],
+      "children": [
+        "front-head-ear-left",
+        "front-head-ear-right",
+        "front-head-eye-left",
+        "front-head-eye-right"
+      ]
+    },
+    "front-head-eye-right": {
+      "parent": "front-head",
+      "pivot": [
+        182,
+        80
+      ],
+      "children": []
+    },
+    "front-head-eye-left": {
+      "parent": "front-head",
+      "pivot": [
+        126,
+        80
+      ],
+      "children": []
+    },
+    "front-head-ear-right": {
+      "parent": "front-head",
+      "pivot": [
+        192,
+        78
+      ],
+      "children": []
+    },
+    "front-head-ear-left": {
+      "parent": "front-head",
+      "pivot": [
+        108,
+        78
+      ],
+      "children": []
+    }
+  },
+  "Singer": {
+    "art": {
+      "parent": null,
+      "pivot": [
+        640,
+        426
+      ],
+      "children": [
+        "front",
+        "turn",
+        "profile",
+        "back",
+        "expression-1",
+        "expression-2",
+        "expression-3",
+        "expression-4",
+        "microphone"
+      ]
+    },
+    "microphone": {
+      "parent": "art",
+      "pivot": [
+        1140,
+        712
+      ],
+      "children": []
+    },
+    "expression-4": {
+      "parent": "art",
+      "pivot": [
+        944,
+        800
+      ],
+      "children": []
+    },
+    "expression-3": {
+      "parent": "art",
+      "pivot": [
+        678,
+        800
+      ],
+      "children": []
+    },
+    "expression-2": {
+      "parent": "art",
+      "pivot": [
+        416,
+        800
+      ],
+      "children": []
+    },
+    "expression-1": {
+      "parent": "art",
+      "pivot": [
+        140,
+        800
+      ],
+      "children": []
+    },
+    "back": {
+      "parent": "art",
+      "pivot": [
+        1076,
+        512
+      ],
+      "children": [
+        "back-head"
+      ]
+    },
+    "back-head": {
+      "parent": "back",
+      "pivot": [
+        1076,
+        112
+      ],
+      "children": []
+    },
+    "profile": {
+      "parent": "art",
+      "pivot": [
+        744,
+        512
+      ],
+      "children": [
+        "profile-head"
+      ]
+    },
+    "profile-head": {
+      "parent": "profile",
+      "pivot": [
+        744,
+        112
+      ],
+      "children": []
+    },
+    "turn": {
+      "parent": "art",
+      "pivot": [
+        490,
+        512
+      ],
+      "children": [
+        "turn-head"
+      ]
+    },
+    "turn-head": {
+      "parent": "turn",
+      "pivot": [
+        490,
+        112
+      ],
+      "children": []
+    },
+    "front": {
+      "parent": "art",
+      "pivot": [
+        180,
+        512
+      ],
+      "children": [
+        "front-head",
+        "front-arm-left",
+        "front-arm-right",
+        "front-leg-left",
+        "front-leg-right"
+      ]
+    },
+    "front-leg-right": {
+      "parent": "front",
+      "pivot": [
+        276,
+        442
+      ],
+      "children": []
+    },
+    "front-leg-left": {
+      "parent": "front",
+      "pivot": [
+        188,
+        442
+      ],
+      "children": []
+    },
+    "front-arm-right": {
+      "parent": "front",
+      "pivot": [
+        270,
+        136
+      ],
+      "children": [
+        "front-arm-right-hand"
+      ]
+    },
+    "front-arm-right-hand": {
+      "parent": "front-arm-right",
+      "pivot": [
+        314,
+        274
+      ],
+      "children": []
+    },
+    "front-arm-left": {
+      "parent": "front",
+      "pivot": [
+        196,
+        136
+      ],
+      "children": [
+        "front-arm-left-hand"
+      ]
+    },
+    "front-arm-left-hand": {
+      "parent": "front-arm-left",
+      "pivot": [
+        152,
+        274
+      ],
+      "children": []
+    },
+    "front-head": {
+      "parent": "front",
+      "pivot": [
+        232,
+        116
+      ],
+      "children": [
+        "front-head-eye-left",
+        "front-head-eye-right",
+        "front-head-mouth"
+      ]
+    },
+    "front-head-mouth": {
+      "parent": "front-head",
+      "pivot": [
+        232,
+        90
+      ],
+      "children": []
+    },
+    "front-head-eye-right": {
+      "parent": "front-head",
+      "pivot": [
+        244,
+        70
+      ],
+      "children": []
+    },
+    "front-head-eye-left": {
+      "parent": "front-head",
+      "pivot": [
+        220,
+        70
+      ],
+      "children": []
+    }
+  },
+  "Man": {
+    "art": {
+      "parent": null,
+      "pivot": [
+        640,
+        426
+      ],
+      "children": [
+        "front",
+        "turn",
+        "profile",
+        "back",
+        "expression-1",
+        "expression-2",
+        "expression-3",
+        "expression-4",
+        "pipe"
+      ]
+    },
+    "pipe": {
+      "parent": "art",
+      "pivot": [
+        1140,
+        712
+      ],
+      "children": []
+    },
+    "expression-4": {
+      "parent": "art",
+      "pivot": [
+        900,
+        800
+      ],
+      "children": []
+    },
+    "expression-3": {
+      "parent": "art",
+      "pivot": [
+        678,
+        800
+      ],
+      "children": []
+    },
+    "expression-2": {
+      "parent": "art",
+      "pivot": [
+        416,
+        800
+      ],
+      "children": []
+    },
+    "expression-1": {
+      "parent": "art",
+      "pivot": [
+        140,
+        800
+      ],
+      "children": []
+    },
+    "back": {
+      "parent": "art",
+      "pivot": [
+        1094,
+        512
+      ],
+      "children": [
+        "back-head"
+      ]
+    },
+    "back-head": {
+      "parent": "back",
+      "pivot": [
+        1094,
+        112
+      ],
+      "children": []
+    },
+    "profile": {
+      "parent": "art",
+      "pivot": [
+        774,
+        512
+      ],
+      "children": [
+        "profile-head"
+      ]
+    },
+    "profile-head": {
+      "parent": "profile",
+      "pivot": [
+        774,
+        112
+      ],
+      "children": []
+    },
+    "turn": {
+      "parent": "art",
+      "pivot": [
+        490,
+        512
+      ],
+      "children": [
+        "turn-head"
+      ]
+    },
+    "turn-head": {
+      "parent": "turn",
+      "pivot": [
+        490,
+        112
+      ],
+      "children": []
+    },
+    "front": {
+      "parent": "art",
+      "pivot": [
+        170,
+        512
+      ],
+      "children": [
+        "front-head",
+        "front-arm-left",
+        "front-arm-right",
+        "front-leg-left",
+        "front-leg-right"
+      ]
+    },
+    "front-leg-right": {
+      "parent": "front",
+      "pivot": [
+        232,
+        442
+      ],
+      "children": []
+    },
+    "front-leg-left": {
+      "parent": "front",
+      "pivot": [
+        144,
+        442
+      ],
+      "children": []
+    },
+    "front-arm-right": {
+      "parent": "front",
+      "pivot": [
+        254,
+        158
+      ],
+      "children": [
+        "front-arm-right-hand"
+      ]
+    },
+    "front-arm-right-hand": {
+      "parent": "front-arm-right",
+      "pivot": [
+        298,
+        274
+      ],
+      "children": []
+    },
+    "front-arm-left": {
+      "parent": "front",
+      "pivot": [
+        126,
+        158
+      ],
+      "children": [
+        "front-arm-left-hand"
+      ]
+    },
+    "front-arm-left-hand": {
+      "parent": "front-arm-left",
+      "pivot": [
+        82,
+        274
+      ],
+      "children": []
+    },
+    "front-head": {
+      "parent": "front",
+      "pivot": [
+        188,
+        138
+      ],
+      "children": [
+        "front-head-eye-left",
+        "front-head-eye-right",
+        "front-head-mouth"
+      ]
+    },
+    "front-head-mouth": {
+      "parent": "front-head",
+      "pivot": [
+        188,
+        102
+      ],
+      "children": []
+    },
+    "front-head-eye-right": {
+      "parent": "front-head",
+      "pivot": [
+        200,
+        82
+      ],
+      "children": []
+    },
+    "front-head-eye-left": {
+      "parent": "front-head",
+      "pivot": [
+        176,
+        82
+      ],
+      "children": []
+    }
+  },
+  "Village_Layered": {
+    "art": {
+      "parent": null,
+      "pivot": [
+        640,
+        360
+      ],
+      "children": [
+        "sky",
+        "mountains",
+        "village",
+        "ground",
+        "tree",
+        "bridge",
+        "water",
+        "flowers"
+      ]
+    },
+    "flowers": {
+      "parent": "art",
+      "pivot": [
+        60,
+        712
+      ],
+      "children": []
+    },
+    "water": {
+      "parent": "art",
+      "pivot": [
+        628,
+        692
+      ],
+      "children": []
+    },
+    "bridge": {
+      "parent": "art",
+      "pivot": [
+        306,
+        658
+      ],
+      "children": []
+    },
+    "tree": {
+      "parent": "art",
+      "pivot": [
+        168,
+        496
+      ],
+      "children": []
+    },
+    "ground": {
+      "parent": "art",
+      "pivot": [
+        642,
+        536
+      ],
+      "children": []
+    },
+    "village": {
+      "parent": "art",
+      "pivot": [
+        796,
+        366
+      ],
+      "children": []
+    },
+    "mountains": {
+      "parent": "art",
+      "pivot": [
+        842,
+        152
+      ],
+      "children": []
+    },
+    "sky": {
+      "parent": "art",
+      "pivot": [
+        842,
+        44
+      ],
+      "children": []
+    }
+  }
+}

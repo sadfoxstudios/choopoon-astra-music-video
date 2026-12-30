@@ -1,10 +1,10 @@
 ---
 name: character-motion
-description: Block, rig, animate and review the Choopoon characters, especially seated dance, facial acting and believable physical contact.
+description: Animate the Choopoon 2.5D SVG cutouts, including seated dance, facial acting, and believable support contacts.
 ---
 
-1. Locate supports and center of mass in reference and board poses. Draw or mark contact, extreme, breakdown and recovery poses.
-2. Check lower-body IK and seat contact, hand and prop offsets, eyelids and jaw controls. Confirm skin weighting in the largest poses and keep editable controls.
-3. Block the actual shot in stepped mode. For S05, keep the same shot from reveal through wink. Start the sway at the pelvis and ribs, delay the wrists slightly, then land a counter-sway with its own weight and rhythm. Keep pipe, head, eyes and hands coordinated.
-4. In spline, track wrist and chin arcs and look for interpolated contact drift or overshoot. Refine breathing, pupils and cloth overlap without obscuring the lyric accents. Review the dance without motion blur before re-enabling it.
-5. Render the entire movement from the edit camera. Scrub the contacts and transition and record observed issues and retest evidence in PROGRESS.md.
+1. Locate support, center of mass, extremes and direction changes in reference. Block the actual shot on an exposure sheet.
+2. Read the supplied SVG group map and use transforms in viewBox units. Test a small range, then repair seams, paint hidden portions and add replacement drawings where the masks stop working. Track prop and accent layers with their true parents.
+3. Keep the final S05 camera across both sway targets. Draw a readable neutral passing pose with a stable support. Offset ribs, shoulders, elbows and wrists; shift the weight before extending the reach. Match hand and pipe attachment points across replacements.
+4. Use substitution drawings for eyelids, pupils, expressions and Persian mouth shapes. Refine arcs, spacing and overlap with intentional holds. Inspect small movements in the full shot so they support the acting.
+5. Review the rendered motion at speed and scrub joints, occlusion, seat, boots and wink. Write defect and retest evidence in PROGRESS.md.

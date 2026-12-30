@@ -1,8 +1,7 @@
 # Choopoon production
 
-- Follow [PROMPT.md](PROMPT.md) for scope, acceptance gates, and Git checkpoints.
-- Read [the shot plan](docs/storyboard.md), [audio timing](docs/audio.md), and [asset sources](assets/SOURCES.md) before animating. Use the attached owner storyboard as the visual authority.
-- Load the two repository skills from `.agents/skills/` explicitly if discovery is unavailable.
-- Use Blender with editable rig controls and reproducible headless builds. Confirm the render path and private inputs early.
-- Git stage specific files. Keep source WAV/PDF, voice-bearing outputs, unlicensed references, secrets, and render caches out of public Git history.
-- Work on the user's writable fork or a branch they authorize. Keep useful, tested checkpoint commits even if remote writes fail. Never force-push.
+- Follow [PROMPT.md](PROMPT.md) for scope, acceptance gates, and Git checkpoints. The production medium is illustrated 2.5D cutout animation built from the existing SVGs.
+- Read [the asset guide](Astra/ANIMATION_GUIDE.md), [the shot plan](docs/storyboard.md), [audio timing](docs/audio.md), and both skills in `.agents/skills/`.
+- Protect the supplied artwork. Keep original SVGs byte-for-byte, and put repairs and animated derivatives in new source paths. Keep one isolated SVG scene document per shot. Preserve local IDs, clips and definitions.
+- Stage specific files. Keep the original WAV and PDF, private reference crops, audio-bearing exports, secrets and render caches out of public Git history.
+- Work on the user's writable fork or a branch they authorize. Keep local checkpoint commits if remote writes fail. Never force-push.

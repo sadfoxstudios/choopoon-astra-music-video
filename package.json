@@ -1,0 +1,11 @@
+{
+  "name": "choopoon-astra-music-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "smoke": "node tools/svg-smoke.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

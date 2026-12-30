@@ -1,9 +1,9 @@
 ---
 name: shot-finishing
-description: Set up and render the Choopoon shots in Blender, validate edit continuity and original audio sync, and hand off finished deliverables.
+description: Compose the supplied SVG shot art as a multiplane 2.5D scene, render deterministic frames, and verify the Choopoon edit and audio.
 ---
 
-1. Build one village layout and link it across five cameras. Preserve roof/bridge sightlines, the daughter and lamb's screen direction, and the continuous final sway.
-2. Establish scale, light direction and a readable subject-first value hierarchy. Add wind and water at different tempos and scales, and keep the drifting smoke clear of the main face details.
-3. Render a cheap representative frame and sample actual frame cost. Batch film renders as numbered image sequences. Preserve completed frames if interrupted. Use FFmpeg for the cut and private audio mux.
-4. Review the full low-res cut with audio, then use dense frame strips and targeted re-renders for motion or lighting defects. Follow PROMPT.md for the delivery criteria and Git checkpoint cadence.
+1. Keep each SVG document isolated. Preserve its definitions, clips, viewBox, layer IDs and paint order. Sort depth and mask overlap deliberately. Build overscan or paint exposed layers where parallax reveals holes.
+2. Use purposeful camera moves and independently paced background details. Keep rooftop and bridge eyelines, lighting, and scale coherent. Compare panels 5 and 6 against the same animated camera at their corresponding frames.
+3. Check rendering from a fresh checkout. Render numbered lossless frames by explicit time, with restartable ranges and a low-resolution review copy. Use FFmpeg for the cut and private WAV mux.
+4. Watch the full cut with audio, then use dense frame strips to diagnose contacts or exposure changes. Follow PROMPT.md for the technical and Git review gates.
