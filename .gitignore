@@ -1,0 +1,16 @@
+/private-inputs/
+/out/
+/.toolchain/
+__pycache__/
+.env
+.env.*
+*.blend[0-9]
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.mp4
+*.mov
+*.mkv
+*.pdf
